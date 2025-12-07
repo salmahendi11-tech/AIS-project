@@ -1,0 +1,114 @@
+/* About start*/
+#about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fffaf7;
+}
+
+#about .title {
+    text-align: center;
+    margin-bottom: 4rem;  
+    background-color: #f2e8dc;
+    padding: 60px 20px;
+}
+
+#about h1 {
+    font-size: 40px;
+    color: #383848;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+#about .title p {
+    font-size: 14px;
+    color: #9a9a9a;
+    font-weight: 600;
+}
+
+#about .about-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 50px 10px;
+    background-color: #fff;
+}
+
+#about .about-content img {
+    max-width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#about .about-content p {
+    color: #9a9a9a;
+    font-weight: 500;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.unique-values {
+    background-color: #f8f3ef;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.unique-values h2{
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+
+.values {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.value-box {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 30px 20px;
+    width: 250px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+    font-size: 2em;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.message {
+    background-color: #f2e8dc;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.message .quote {
+    font-style: italic;
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+.team {
+    font-size: 1em;
+    color: #7a5c4c;
+    margin-bottom: 20px;
+}
+
+.cta-btn {
+    text-decoration: none;
+    background-color: #a67c52;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background-color: #8c6239;
+}
+/* About End */
